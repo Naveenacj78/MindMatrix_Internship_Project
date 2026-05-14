@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "623160808033",
+    "project_id": "parisara-cycle-f6d4f",
+    "storage_bucket": "parisara-cycle-f6d4f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:623160808033:android:bdb3a31126a7e869c25020",
+        "android_client_info": {
+          "package_name": "com.example.parisara_cycle"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFO0crsYOQOM6ZyWaUX9kRJ-GU2Vqbzyc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
